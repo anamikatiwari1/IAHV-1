@@ -1,0 +1,1 @@
+GitHub CLI (Optional add-on). If you specifically want to manage GitHub pull requests, issues, and repos from your terminal, install the GitHub CLI via winget install --id GitHub.cli.

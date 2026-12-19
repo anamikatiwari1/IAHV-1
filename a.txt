@@ -1,1 +1,0 @@
-install Git for Windows, which provides both native Windows integration and Git Bash (a Unix-style terminal emulator).
